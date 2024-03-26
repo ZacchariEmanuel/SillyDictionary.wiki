@@ -1,6 +1,8 @@
 WordTypes are properties that are assigned to words. They determine if a word is eligible to replace a token. 
 
-Some WordTypes have special rules that are applied to them.
+***
+
+Some WordTypes have special rules that are applied to them:
 
 ### -ing
 
@@ -12,7 +14,9 @@ i.e. `Speak | Verb, -ing` produces the same result as the lines `Speak | Verb` a
 The word is also considered to be a past tense Verb if "ed" is added to the end.
 i.e. `Kick | Verb, -ed` produces the same result as the lines `Kick | Verb` and `Kicked | Verbed` together
 
-Other WordTypes have special rules applied to them when a sentence is choosing a token to replace them with.
+***
+
+Other WordTypes have special rules applied to them when a sentence is choosing a token to replace them with:
 
 ### SuperNoun
 
